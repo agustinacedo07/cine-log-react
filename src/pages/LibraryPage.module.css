@@ -1,0 +1,45 @@
+.page {
+  padding-block: var(--space-7) var(--space-8);
+}
+
+.title {
+  font-size: 34px;
+  margin-bottom: var(--space-5);
+}
+
+.filters {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.filterBtn:hover {
+  color: var(--color-text);
+}
+
+.filterActive {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  color: #1a1410;
+}
+
+.hint {
+  color: var(--color-text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--space-4);
+}

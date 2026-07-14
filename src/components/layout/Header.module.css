@@ -1,0 +1,76 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(20, 16, 15, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Fila de "perforaciones" de fotograma, un guiño a la tira de celuloide */
+.sprockets {
+  height: 6px;
+  background-image: radial-gradient(circle, var(--color-border) 2px, transparent 2px);
+  background-size: 18px 6px;
+  background-repeat: repeat-x;
+  opacity: 0.8;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  gap: var(--space-5);
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 26px;
+  letter-spacing: 0.03em;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.logoAccent {
+  color: var(--color-gold);
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-5);
+  overflow-x: auto;
+}
+
+.link {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  padding: 6px 2px;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.link:hover {
+  color: var(--color-text);
+}
+
+.active {
+  color: var(--color-gold);
+  border-color: var(--color-gold);
+}
+
+@media (max-width: 640px) {
+  .inner {
+    height: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: var(--space-3);
+    gap: var(--space-3);
+  }
+  .nav {
+    gap: var(--space-4);
+    width: 100%;
+  }
+}

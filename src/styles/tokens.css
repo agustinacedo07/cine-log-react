@@ -1,0 +1,42 @@
+:root {
+  /* --- Color --- */
+  --color-bg: #14100f;
+  --color-bg-raised: #1c1613;
+  --color-surface: #221b17;
+  --color-surface-hover: #2b221d;
+  --color-border: #372c25;
+
+  --color-text: #f2ede4;
+  --color-text-muted: #a89c8d;
+  --color-text-faint: #6f6459;
+
+  --color-gold: #d4a24e;
+  --color-gold-soft: #e9c98a;
+  --color-velvet: #a8324a;
+  --color-velvet-soft: #c85a70;
+  --color-green: #5f8a5a;
+
+  /* --- Tipografía --- */
+  --font-display: 'Bebas Neue', 'Archivo', sans-serif;
+  --font-body: 'Archivo', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* --- Espaciado --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* --- Radios y sombras --- */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --shadow-card: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --shadow-raised: 0 16px 40px -16px rgba(0, 0, 0, 0.7);
+
+  --container-width: 1180px;
+}

@@ -1,0 +1,41 @@
+.stars {
+  display: inline-flex;
+  gap: var(--space-1);
+}
+
+.star {
+  background: none;
+  border: none;
+  padding: 2px;
+  line-height: 1;
+  color: var(--color-text-faint);
+}
+
+.star:disabled {
+  cursor: default;
+}
+
+.star:not(:disabled):hover .empty {
+  color: var(--color-gold-soft);
+}
+
+.filled {
+  color: var(--color-gold);
+}
+
+.empty {
+  color: var(--color-border);
+  transition: color 0.15s ease;
+}
+
+.sm .star {
+  font-size: 14px;
+}
+
+.md .star {
+  font-size: 20px;
+}
+
+.lg .star {
+  font-size: 28px;
+}

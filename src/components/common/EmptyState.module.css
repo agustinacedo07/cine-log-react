@@ -1,0 +1,30 @@
+.wrap {
+  text-align: center;
+  padding: var(--space-8) var(--space-5);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-muted);
+}
+
+.clapper {
+  font-size: 32px;
+  margin-bottom: var(--space-3);
+}
+
+.title {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.desc {
+  font-size: 14px;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.action {
+  margin-top: var(--space-5);
+}

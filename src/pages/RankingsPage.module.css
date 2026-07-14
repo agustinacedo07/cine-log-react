@@ -1,0 +1,91 @@
+.page {
+  padding-block: var(--space-7) var(--space-8);
+}
+
+.title {
+  font-size: 34px;
+}
+
+.lead {
+  color: var(--color-text-muted);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-6);
+}
+
+.controls {
+  display: flex;
+  gap: var(--space-5);
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.control label {
+  font-size: 12px;
+  color: var(--color-text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.control select {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  list-style: none;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+
+.rank {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--color-gold);
+  width: 48px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.cardWrap {
+  flex: 1;
+  max-width: 200px;
+}
+
+.genreTag {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--color-text-faint);
+  padding: 4px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+}
+
+@media (max-width: 560px) {
+  .item {
+    flex-wrap: wrap;
+  }
+  .genreTag {
+    margin-left: 64px;
+  }
+}
